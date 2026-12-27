@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.1.1] - 2026-12-27
+
+### 🐛 Исправления (Bug Fixes)
+
+- *(mods)* Add Wi-zoom as built-in
+
 ## [0.1.0] - 2026-12-27
 
 ### 🚀 Новое (Features)
