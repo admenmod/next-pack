@@ -85,7 +85,6 @@ TenshiLib (tenshilib-1.20.1-1.7.6-forge.jar)
 Terralith (Terralith_1.20.x_v2.5.4.jar)
 Wall-Jump TXF (walljump-1.20.1-1.3.8-forge.jar)
 Waystones (waystones-forge-1.20.1-14.1.21.jar)
-WI Zoom (WI-Zoom-1.5-MC1.20.1-Forge.jar)
 Xaero's Minimap (Xaeros_Minimap_25.2.10_Forge_1.20.jar)
 Xaero's World Map (XaerosWorldMap_1.39.12_Forge_1.20.jar)
 ```

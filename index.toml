@@ -85,6 +85,10 @@ file = "kubejs/startup_scripts/golden_apple_items.js"
 hash = "847df20179b5495a5abeefdf349bdecc1ba0468dca0980d81420ccd402c3538a"
 
 [[files]]
+file = "mods/WI-Zoom-1.5-MC1.20.1-Forge.jar"
+hash = "76a7b8e701d0ef27b1836a300ebd65b48193d211c0032511c943472fa653d883"
+
+[[files]]
 file = "mods/advanced-finders.pw.toml"
 hash = "8da5447d5f93a9ddc4d1e759f7bbd54a328e7230112cd793b5e801cea0f920cf"
 metafile = true
@@ -502,11 +506,6 @@ metafile = true
 [[files]]
 file = "mods/waystones.pw.toml"
 hash = "1dc6ca31c7b6912c494caa2a4f5f9f7250af50fbeb9ce9141ae9b741f9861987"
-metafile = true
-
-[[files]]
-file = "mods/wi-zoom.pw.toml"
-hash = "96f395c71e727cd170cc85473fd26500b9e6c8555fa9b86f645746860938e6b7"
 metafile = true
 
 [[files]]
