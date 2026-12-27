@@ -1,0 +1,13 @@
+name = "Advanced Finders"
+filename = "AdFinders-1.20.1-9.1.16.0-build.2396.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SqCie2yJ/versions/qlsajz7W/AdFinders-1.20.1-9.1.16.0-build.2396.jar"
+hash-format = "sha512"
+hash = "0f5da5f15ac118f99abb905066847a895246eaea5d214a6fc279032912a714a3c50d403a57f59304d501001ebb7fda5c5a6352cf4a9476759e0d4241846d6611"
+
+[update]
+[update.modrinth]
+mod-id = "SqCie2yJ"
+version = "qlsajz7W"

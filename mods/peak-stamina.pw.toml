@@ -1,0 +1,13 @@
+name = "Peak Stamina"
+filename = "PeakStamina Forge 2.3.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ntZfcsjr/versions/ZtnMx2TJ/PeakStamina%20Forge%202.3.2.jar"
+hash-format = "sha512"
+hash = "654f3e2cc7e05088029d58028fc89b7987680dcb8e802497beaffd31d3616a5762bfbb0075c60270ddf9bdeaaa5338558828cdbb454787a98c15191042a94232"
+
+[update]
+[update.modrinth]
+mod-id = "ntZfcsjr"
+version = "ZtnMx2TJ"

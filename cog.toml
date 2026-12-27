@@ -3,22 +3,24 @@ disable_changelog = true
 
 pre_bump_hooks = [
     "sed -i.bak 's/^version = \".*\"/version = \"{{version}}\"/' pack.toml && rm -f pack.toml.bak",
+    "{ echo '# Список модов'; echo ''; echo '```text'; packwiz list -v; echo '```'; } > MODLIST.md",
     "packwiz refresh",
     "git-cliff --tag {{version_tag}} -o CHANGELOG.md",
-    "git add CHANGELOG.md pack.toml index.toml"
+    "git add CHANGELOG.md MODLIST.md pack.toml index.toml"
 ]
+
+[git_hooks.commit-msg]
+script = """#!/bin/sh
+set -e
+cog verify --file $1
+"""
 
 [git_hooks.pre-commit]
 script = """#!/bin/sh
 set -e
 if [ -f "pack.toml" ]; then
     packwiz refresh
-    git add index.toml
+    { echo '# Список модов'; echo ''; echo '```text'; packwiz list -v; echo '```'; } > MODLIST.md
+    git add index.toml pack.toml MODLIST.md
 fi
-"""
-
-[git_hooks.commit-msg]
-script = """#!/bin/sh
-set -e
-cog verify --file $1
 """

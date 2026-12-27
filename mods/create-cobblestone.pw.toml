@@ -1,0 +1,13 @@
+name = "Create Cobblestone"
+filename = "createcobblestone-1.5.1+forge-1.20.1-161.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ihpnEd80/versions/CPwDXfNT/createcobblestone-1.5.1%2Bforge-1.20.1-161.jar"
+hash-format = "sha512"
+hash = "71152291cf3c82a412a9ab47e803ffcc91fde0a62b698ec4afd399e03a920443ba56c9de3ab60227f62af6d2abbe22aacf947d20e0dd689318d08a06676b57b3"
+
+[update]
+[update.modrinth]
+mod-id = "ihpnEd80"
+version = "CPwDXfNT"

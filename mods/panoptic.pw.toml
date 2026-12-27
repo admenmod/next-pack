@@ -1,0 +1,13 @@
+name = "Panoptic"
+filename = "Panoptic-1.08a-Forge-1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/kLz9tNkz/versions/RHkqJzZR/Panoptic-1.08a-Forge-1.20.1.jar"
+hash-format = "sha512"
+hash = "af8ab3fcada894db4909c5ea10fb572ce54cbdf7a9e2e9c232694e5e01b951cc72d68b13272975db6b2475483d3322489ab03814eaa9d49425f0c902402c8587"
+
+[update]
+[update.modrinth]
+mod-id = "kLz9tNkz"
+version = "RHkqJzZR"

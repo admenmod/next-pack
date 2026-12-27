@@ -1,0 +1,13 @@
+name = "Command Keys"
+filename = "commandkeys-forge-2.4.0+1.20.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/65UyswbY/versions/p2wLYcY8/commandkeys-forge-2.4.0%2B1.20.1.jar"
+hash-format = "sha512"
+hash = "00679f86631faccd7cecc83dafa8ecfb5cde298ca06deea53ce49a146a191e46233abac02a13569d9cee7cc6df881ad4bf03e2c39fdbfb41aac2a87cd70fae91"
+
+[update]
+[update.modrinth]
+mod-id = "65UyswbY"
+version = "p2wLYcY8"

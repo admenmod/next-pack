@@ -1,0 +1,13 @@
+name = "Large Ore Deposits"
+filename = "AdLods-1.20.1-8.1.12.1-build.2396.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Y3a9lWnU/versions/C5jWqrnx/AdLods-1.20.1-8.1.12.1-build.2396.jar"
+hash-format = "sha512"
+hash = "6f54033c520a89b5b3f63d2a21c1e4e90df6fbef35cef3102a189ca204766eebaad00199de068d3bace01201350111b5433ea894cb078c7e676eccc7c41578e3"
+
+[update]
+[update.modrinth]
+mod-id = "Y3a9lWnU"
+version = "C5jWqrnx"

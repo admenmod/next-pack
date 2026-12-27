@@ -1,0 +1,13 @@
+name = "Sophisticated Tactical Backpacks (And Ammo Reload Upgrade)"
+filename = "militarybackpack-1.7.0-all.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "1aeff28487aa09a23a9a76e5ea6d7b445b2def03"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9945113
+project-id = 1665194

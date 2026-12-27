@@ -1,0 +1,13 @@
+name = "[TaCZ] Juggernaut Armoury"
+filename = "jagtaczarmor-1.0.9.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "09fb9278b3db1445a22c0f74f93443ca79ff43c5"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8873858
+project-id = 1574829

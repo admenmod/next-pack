@@ -1,0 +1,13 @@
+name = "Mi Alliance: Invasion"
+filename = "mialliance-4.5.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/drGKHwAq/versions/6KHfVz3D/mialliance-4.5.3.jar"
+hash-format = "sha512"
+hash = "682d5e8a3f36acfc058978cf06e0b9fd3f00fd153b66facec5279a247833dac8facf8e7870025d78910682c2b8859982061b9c13df9f70bcc5804ed6e2c7377c"
+
+[update]
+[update.modrinth]
+mod-id = "drGKHwAq"
+version = "6KHfVz3D"

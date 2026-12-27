@@ -1,0 +1,13 @@
+name = "Damage Numbers: Floating Damage Indicators & Crits"
+filename = "damagenumbers-forge-mc1.20.1-0.1.4.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "dfee35e9e1a1b870e095a8e18680f883f7f6763d"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 9728402
+project-id = 1754205

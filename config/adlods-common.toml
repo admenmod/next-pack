@@ -1,0 +1,26 @@
+[Deposits]
+	disabledDeposits = "NONE"
+	globalSizeMultiplier = 1.0
+	globalSpawnRateMultiplier = 1.0
+
+[Veins]
+	disableVanillaLargeVeins = true
+	disabledVeins = "VANILLA"
+	includeNonOreVeins = false
+
+[Indicators]
+	enabled = true
+	alwaysOnCeiling = false
+	showOreComposition = true
+	spawnFlowers = "ANY"
+	spawnPebbles = "ANYWHERE"
+	spawnSurfaceSamples = "ANYWHERE"
+
+[Features]
+	disabledFeatures = ["create:zinc_ore"]
+
+[Stripper]
+	dressUnloadedChunks = true
+
+[Vanilla]
+	fixOceanFloorHeightmap = true

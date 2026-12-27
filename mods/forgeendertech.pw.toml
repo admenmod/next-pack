@@ -1,0 +1,13 @@
+name = "ForgeEndertech"
+filename = "ForgeEndertech-1.20.1-11.1.12.0-build.2396.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EgS8gGp8/versions/aYA0rEHs/ForgeEndertech-1.20.1-11.1.12.0-build.2396.jar"
+hash-format = "sha512"
+hash = "07f232e258c588194534f11fb7df85649d7fbc812f297870872ab8c450925300d1c0fc1bc49a8d136d4d2e16aa0b16252fa963d98b63c7d4ea8d8c096f507f55"
+
+[update]
+[update.modrinth]
+mod-id = "EgS8gGp8"
+version = "aYA0rEHs"

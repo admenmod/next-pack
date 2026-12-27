@@ -1,0 +1,10 @@
+.git/
+.github/
+.gitignore
+.packwizignore
+cog.toml
+cliff.toml
+
+README.md
+CHANGELOG.md
+MODLIST.md

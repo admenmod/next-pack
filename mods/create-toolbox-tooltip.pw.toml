@@ -1,0 +1,13 @@
+name = "Create Toolbox Tooltip"
+filename = "createtoolboxtooltip-1.0.3+1.20.1-forge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/Dzv48h3w/versions/dDdZadfY/createtoolboxtooltip-1.0.3%2B1.20.1-forge.jar"
+hash-format = "sha512"
+hash = "058772eba9d855fb9d75ec8bcb387efa760cc81f1c6cea9a5c26e35dcf5cff7d94dfd7b0530e96a82ef43e57b007872e002281cad496bdd7c509ca92d57461d8"
+
+[update]
+[update.modrinth]
+mod-id = "Dzv48h3w"
+version = "dDdZadfY"
