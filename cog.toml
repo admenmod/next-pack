@@ -1,23 +1,24 @@
-from_latest_tag = false
-ignore_merge_commits = false
-disable_changelog = false
-generate_mono_repository_global_tag = true
-branch_whitelist = []
-skip_ci = "[skip ci]"
-skip_untracked = false
-pre_bump_hooks = []
-post_bump_hooks = []
-pre_package_bump_hooks = []
-post_package_bump_hooks = []
+tag_prefix = "v"
+disable_changelog = true
 
-[git_hooks]
+pre_bump_hooks = [
+    "sed -i.bak 's/^version = \".*\"/version = \"{{version}}\"/' pack.toml && rm -f pack.toml.bak",
+    "packwiz refresh",
+    "git-cliff --tag {{version_tag}} -o CHANGELOG.md",
+    "git add CHANGELOG.md pack.toml index.toml"
+]
 
-[commit_types]
+[git_hooks.pre-commit]
+script = """#!/bin/sh
+set -e
+if [ -f "pack.toml" ]; then
+    packwiz refresh
+    git add index.toml
+fi
+"""
 
-[changelog]
-path = "CHANGELOG.md"
-authors = []
-
-[bump_profiles]
-
-[packages]
+[git_hooks.commit-msg]
+script = """#!/bin/sh
+set -e
+cog verify --file $1
+"""
