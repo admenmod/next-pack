@@ -399,6 +399,11 @@ hash = "fb7c703d881d753646398896bd9ef64451ec0d4da99146aff038bd737e0b87c7"
 metafile = true
 
 [[files]]
+file = "mods/paspeakstamina.pw.toml"
+hash = "1d8bca019f9b03234b4c8e08279a0475d48e5b331017e48a2d8b8e7cb28c5752"
+metafile = true
+
+[[files]]
 file = "mods/peak-stamina.pw.toml"
 hash = "41e50e6ba164a1b72c205550aa4d6c2306d1932fdff21ededf6fb6453db0d7bc"
 metafile = true
@@ -416,11 +421,6 @@ metafile = true
 [[files]]
 file = "mods/power-grid.pw.toml"
 hash = "c5eb3a7714fae722024e80c6e752a8a7362c9e2ee86564a4074deb03346ff099"
-metafile = true
-
-[[files]]
-file = "mods/prone-and-slide-peak-stamina.pw.toml"
-hash = "6c77c6cb61fb0b6ceec5dfaa3b7631b119006373309b64eea7162d9ef601539b"
 metafile = true
 
 [[files]]

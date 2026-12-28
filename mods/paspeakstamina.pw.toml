@@ -1,4 +1,4 @@
-name = "Prone and Slide + Peak Stamina"
+name = "paspeakstamina"
 filename = "paspeakstamina-1.1.0.jar"
 side = "both"
 
@@ -6,3 +6,10 @@ side = "both"
 url = "https://github.com/admenmod/paspeakstamina/releases/download/v1.1.0/paspeakstamina-1.1.0.jar"
 hash-format = "sha256"
 hash = "2dd9e4c1caa8a1357835e87b96cdea9b4495316b7e098cf0c719291c5798fafe"
+
+[update]
+[update.github]
+branch = "master"
+regex = "^.+(?<!-api|-dev|-dev-preshadow|-sources)\\.jar$"
+slug = "admenmod/paspeakstamina"
+tag = "v1.1.0"
