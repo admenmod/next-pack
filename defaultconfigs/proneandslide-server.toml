@@ -1,0 +1,47 @@
+
+#Prone and Slide server configuration. Gameplay rules are authoritative on the server.
+[slide]
+	#Enable the slide mechanic.
+	enabled = true
+	#Maximum slide duration in ticks (20 ticks = 1 second).
+	#Range: 5 ~ 200
+	duration = 22
+	#Initial speed boost when starting a slide, in m/s (added on top of current speed).
+	#Range: 0.0 ~ 32.0
+	initial_boost = 12.0
+	#Slide ends when speed drops below this value, in m/s.
+	#Range: 0.1 ~ 10.0
+	min_speed = 1.4
+	#Speed multiplier applied every tick while sliding.
+	#Range: 0.5 ~ 1.0
+	decay = 0.94
+	#Horizontal speed multiplier applied when jumping during the post-slide jump window.
+	#Range: 0.0 ~ 2.0
+	jump_boost = 1.5
+
+#Prone (crawling) configuration.
+[prone]
+	#Enable the prone/crawl mechanic.
+	enabled = true
+	#Automatically stand up from prone when the player starts sprinting.
+	sprint_stand_up = false
+
+#Dive (prone from sprint) configuration.
+[dive]
+	#Enable the dive mechanic (sprint + prone key to dive).
+	enabled = true
+	#Horizontal forward speed of the dive, in blocks/tick (vanilla sprint ~0.28).
+	#Range: 0.0 ~ 4.0
+	boost = 1.2
+	#Vertical launch speed of the dive, in blocks/tick (vanilla jump 0.42).
+	#Range: 0.0 ~ 2.0
+	vertical = 0.5
+	#Ticks after landing during which the player must stay prone after a dive (recovery).
+	#Range: 0 ~ 200
+	recovery_ticks = 10
+
+#Omni-directional movement configuration.
+[omni]
+	#Allow sprinting in all directions (sideways and backwards) at full sprint speed.
+	enabled = false
+
