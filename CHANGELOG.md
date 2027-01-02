@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.2.0] - 2027-01-02
+
+### 🚀 Новое (Features)
+
+- *(config)* Add "defaultconfigs/proneandslide-server.toml"
+- *(config)* Add "config/peakstamina/"
+- *(config)* Update "config/walljump.json5"
+
+### 🐛 Исправления (Bug Fixes)
+
+- *(mods)* Change href mod "paspeakstamina.jar"
+
 ## [0.1.1] - 2026-12-27
 
 ### 🐛 Исправления (Bug Fixes)
