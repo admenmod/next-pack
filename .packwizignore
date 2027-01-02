@@ -1,11 +1,10 @@
-.git/
-.github/
-.gitignore
-.packwizignore
-cog.toml
-cliff.toml
+/*
 
-README.md
-CHANGELOG.md
-MODLIST.md
-INSTALL_GUIDE.md
+!/mods/
+!/config/
+!/global_packs/
+!/resourcepacks/
+!/shaderpacks/
+!/defaultconfigs/
+!/kubejs/
+!/tacz/
